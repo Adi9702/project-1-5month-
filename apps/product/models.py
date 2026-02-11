@@ -49,14 +49,14 @@ class Product(models.Model):
     category = models.ForeignKey(
         Category, verbose_name='Category',
         on_delete=models.CASCADE,
-        related_name='category', 
+        related_name='category_products', 
         blank=True, null=True
     )
     # модель товара
     model = models.ForeignKey(
         Models, verbose_name='models',
         on_delete=models.CASCADE,
-        related_name='models', 
+        related_name='models_products', 
         blank=True, null=True
     )
     # название товара
@@ -117,3 +117,6 @@ class ProductImage(models.Model):
     class Meta:
         verbose_name = 'Фото продукта'
         verbose_name_plural = 'Фото продуктов'
+
+
+
